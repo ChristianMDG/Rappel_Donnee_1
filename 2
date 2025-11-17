@@ -1,0 +1,4 @@
+SELECT e.id, e.first_name, e.last_name
+FROM employees e
+LEFT JOIN leaves l ON e.id = l.employee_id
+WHERE l.id IS NULL;

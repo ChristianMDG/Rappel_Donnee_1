@@ -1,0 +1,24 @@
+CREATE TABLE teams (
+    id SERIAL PRIMARY KEY,
+    name VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE contract_types (
+    id SERIAL PRIMARY KEY,
+    type_name VARCHAR(50) NOT NULL
+);
+
+CREATE TABLE employees (
+    id SERIAL PRIMARY KEY,
+    first_name VARCHAR(50) NOT NULL,
+    last_name VARCHAR(50) NOT NULL,
+    team_id INT REFERENCES teams(id),
+    contract_type_id INT REFERENCES contract_types(id)
+);
+
+CREATE TABLE leaves (
+    id SERIAL PRIMARY KEY,
+    employee_id INT REFERENCES employees(id),
+    start_date DATE NOT NULL,
+    end_date DATE NOT NULL
+);
