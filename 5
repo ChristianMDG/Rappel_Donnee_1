@@ -1,4 +1,18 @@
-SELECT COUNT(DISTINCT e.id) AS employees_on_leave
-FROM employees e
-JOIN leaves l ON e.id = l.employee_id
-WHERE CURRENT_DATE BETWEEN l.start_date AND l.end_date;
+
+select count(distinct e.id_employee) as employee_on_leave from employee as e 
+left join "leave" as l 
+on e.id_employee = l.id_employee
+where current_date between l.start_date AND l.end_date
+
+
+
+
+
+
+
+
+
+
+
+
+

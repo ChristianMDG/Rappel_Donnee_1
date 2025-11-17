@@ -1,0 +1,34 @@
+
+-- create table team(
+-- id_team int primary key,
+-- name varchar(50)
+-- );
+
+-- create table employee (
+-- id_employee int primary key,
+-- first_name varchar(100),
+-- last_name varchar(100),
+-- contract_type varchar(50),
+-- salary int,
+-- id_team int,
+-- foreign key (id_team) references team(id_team)
+-- );
+
+-- create table "leave" (
+-- id_leave int primary key,
+-- id_employee int,
+-- foreign key (id_employee) references employee(id_employee),
+-- start_date date,
+-- end_date date
+-- );
+
+insert into team values (1,'team A'),(2,'team B'),(3,'team C')
+
+insert into employee values
+(1,'chris','RAVELOJAONA','CDI',500000,3),
+(2,'christian','RAVELO','CDD',800000,2),
+(3,'Koto','KELY','stage',300000,3),
+(4,'Lita','Randria','Alternace',500000,1)
+
+insert into "leave" values 
+(1,1,'2025-10-15','2026-01-15')

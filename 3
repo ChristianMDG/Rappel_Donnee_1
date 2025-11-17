@@ -1,10 +1,28 @@
-SELECT 
-    l.id AS leave_id,
-    l.start_date,
-    l.end_date,
-    e.first_name,
-    e.last_name,
-    t.name AS team_name
-FROM leaves l
-JOIN employees e ON l.employee_id = e.id
-LEFT JOIN teams t ON e.team_id = t.id;
+
+select l.id_leave, l.start_date, l.end_date, e.first_name, e.last_name , t.name 
+from "leave" as  l
+left join employee as e 
+on e.id_employee =l.id_employee
+left join team as t
+on t.id_team = e.id_team
+where l.id_employee is not null
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

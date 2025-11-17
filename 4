@@ -1,6 +1,21 @@
-SELECT 
-    ct.type_name AS contract_type,
-    COUNT(e.id) AS employee_count
-FROM contract_types ct
-LEFT JOIN employees e ON ct.id = e.contract_type_id
-GROUP BY ct.id, ct.type_name;
+
+select contract_type, count(contract_type) from employee
+group by id_employee
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,23 @@
+
+create table team(
+id_team int primary key,
+name varchar(50)
+);
+
+create table employee (
+id_employee int primary key,
+first_name varchar(100),
+last_name varchar(100),
+contract_type varchar(50),
+salary int,
+id_team int,
+foreign key (id_team) references team(id_team)
+);
+
+create table "leave" (
+id_leave int primary key,
+id_employee int,
+foreign key (id_employee) references employee(id_employee),
+start_date date,
+end_date date
+);

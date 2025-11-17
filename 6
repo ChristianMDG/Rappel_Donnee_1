@@ -1,9 +1,18 @@
-SELECT 
-    e.id,
-    e.first_name,
-    e.last_name,
-    t.name AS team_name
-FROM employees e
-JOIN leaves l ON e.id = l.employee_id
-LEFT JOIN teams t ON e.team_id = t.id
-WHERE CURRENT_DATE BETWEEN l.start_date AND l.end_date;
+
+select e.first_name, e.last_name ,t.name as employee_on_leave from employee as e 
+left join "leave" as l 
+on e.id_employee = l.id_employee
+left join team as t
+on t.id_team = e.id_team
+where current_date between l.start_date AND l.end_date
+
+
+
+
+
+
+
+
+
+
+

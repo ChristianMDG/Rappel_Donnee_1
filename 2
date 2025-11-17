@@ -1,4 +1,28 @@
-SELECT e.id, e.first_name, e.last_name
-FROM employees e
-LEFT JOIN leaves l ON e.id = l.employee_id
-WHERE l.id IS NULL;
+
+select e.id_employee, e.first_name, e.last_name from employee as e 
+left join "leave" as l 
+on e.id_employee = l.id_employee
+where l.id_employee is null
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
